@@ -19,14 +19,6 @@ in {
           sans-serif = fonts.sansSerif.name;
           monospace = fonts.monospace.name;
         };
-
-        "viewer/view" = {
-          theme = "catppuccin-mocha.json";
-        };
-      };
-
-      themes = {
-        catppuccin-mocha = ./catppuccin-mocha.json;
       };
     };
   };
